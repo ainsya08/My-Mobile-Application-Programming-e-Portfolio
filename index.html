@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Nurain Syafiyah's Mobile Application Programming e-Portfolio at Universiti Kebangsaan Malaysia.">
   <title>Nurain Syafiyah | Mobile Programming e-Portfolio</title>
-
   <style>
     :root {
       --primary: #8b6bb8;
@@ -21,9 +20,7 @@
       --radius: 18px;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -38,16 +35,12 @@
       line-height: 1.65;
     }
 
-    a {
-      color: inherit;
-    }
+    a { color: inherit; }
 
     .container {
       width: min(1120px, calc(100% - 40px));
       margin: 0 auto;
     }
-
-    /* NAVIGATION */
 
     .topbar {
       position: sticky;
@@ -73,9 +66,7 @@
       text-decoration: none;
     }
 
-    .brand span {
-      color: var(--accent);
-    }
+    .brand span { color: var(--accent); }
 
     nav {
       display: flex;
@@ -96,8 +87,6 @@
       background: var(--pale);
       color: var(--primary);
     }
-
-    /* HERO */
 
     .hero {
       padding: 88px 0 76px;
@@ -135,12 +124,10 @@
       margin: 20px 0 16px;
     }
 
-    h1 span {
-      color: var(--primary);
-    }
+    h1 span { color: var(--primary); }
 
     .hero p {
-      color: var(--muted);
+      color: #786d85;
       max-width: 650px;
       font-size: 1.08rem;
       margin: 0 0 25px;
@@ -193,16 +180,8 @@
       margin-bottom: 17px;
     }
 
-    .profile-card h2 {
-      margin: 0 0 5px;
-      font-size: 1.35rem;
-    }
-
-    .profile-card .sub {
-      color: var(--muted);
-      margin: 0 0 18px;
-      font-size: .94rem;
-    }
+    .profile-card h2 { margin: 0 0 5px; font-size: 1.35rem; }
+    .profile-card .sub { color: var(--muted); margin: 0 0 18px; font-size: .94rem; }
 
     .profile-line {
       padding: 10px 0;
@@ -217,21 +196,11 @@
       letter-spacing: .08em;
     }
 
-    .profile-line strong {
-      font-size: .95rem;
-      overflow-wrap: anywhere;
-    }
+    .profile-line strong { font-size: .95rem; overflow-wrap: anywhere; }
 
-    /* GENERAL SECTIONS */
+    section { padding: 76px 0; }
 
-    section {
-      padding: 76px 0;
-    }
-
-    .section-heading {
-      max-width: 700px;
-      margin-bottom: 30px;
-    }
+    .section-heading { max-width: 700px; margin-bottom: 30px; }
 
     .section-kicker {
       color: var(--primary);
@@ -248,12 +217,7 @@
       margin: 8px 0 10px;
     }
 
-    .section-heading p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    /* SDG */
+    .section-heading p { margin: 0; color: var(--muted); }
 
     .sdg-panel {
       display: grid;
@@ -278,16 +242,8 @@
       font-weight: 900;
     }
 
-    .sdg-panel h3 {
-      margin: 0 0 5px;
-    }
-
-    .sdg-panel p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    /* LAB AND PROJECT CARDS */
+    .sdg-panel h3 { margin: 0 0 5px; }
+    .sdg-panel p { margin: 0; color: #786d85; }
 
     .grid {
       display: grid;
@@ -303,9 +259,7 @@
       box-shadow: 0 6px 20px rgba(23,59,118,.045);
     }
 
-    .card-body {
-      padding: 23px;
-    }
+    .card-body { padding: 23px; }
 
     .card-top {
       display: flex;
@@ -326,16 +280,8 @@
       font-weight: 800;
     }
 
-    .card h3 {
-      margin: 0;
-      font-size: 1.25rem;
-      letter-spacing: -.02em;
-    }
-
-    .card p {
-      color: var(--muted);
-      margin: 10px 0 14px;
-    }
+    .card h3 { margin: 0; font-size: 1.25rem; letter-spacing: -.02em; }
+    .card p { color: var(--muted); margin: 10px 0 14px; }
 
     .video-frame {
       width: 100%;
@@ -376,35 +322,11 @@
       margin-bottom: 4px;
     }
 
-    .reflection p {
-      margin: 0;
-      font-size: .93rem;
-    }
+    .reflection p { margin: 0; font-size: .93rem; }
 
-    .project-card {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .project-card .card-body {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: auto;
-      padding-top: 18px;
-    }
-
-    .project-links .button {
-      font-size: .88rem;
-    }
-
-    /* REFLECTION */
+    .project-card { display: flex; flex-direction: column; }
+    .project-card .card-body { display: flex; flex-direction: column; flex: 1; }
+    .project-card .button { align-self: flex-start; margin-top: 17px; }
 
     .reflection-panel {
       padding: 30px;
@@ -414,22 +336,10 @@
       box-shadow: var(--shadow);
     }
 
-    .reflection-panel p {
-      color: var(--muted);
-      margin: 0 0 14px;
-    }
+    .reflection-panel p { color: #786d85; margin: 0 0 14px; }
+    .reflection-panel p:last-child { margin-bottom: 0; }
 
-    .reflection-panel p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* SKILLS */
-
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 11px;
-    }
+    .skills { display: flex; flex-wrap: wrap; gap: 11px; }
 
     .skill {
       padding: 10px 15px;
@@ -440,8 +350,6 @@
       font-weight: 650;
       font-size: .93rem;
     }
-
-    /* RESOURCES */
 
     .resource-list {
       display: grid;
@@ -456,29 +364,10 @@
       border-radius: 15px;
     }
 
-    .resource h3 {
-      margin: 0 0 6px;
-      font-size: 1.05rem;
-    }
+    .resource h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .resource p { margin: 0; color: var(--muted); font-size: .93rem; }
 
-    .resource p {
-      margin: 0;
-      color: var(--muted);
-      font-size: .93rem;
-    }
-
-    .resource a {
-      color: var(--primary-dark);
-      font-weight: 650;
-    }
-
-    /* FOOTER */
-
-    footer {
-      padding: 28px 0;
-      background: #49365f;
-      color: #fff0f7;
-    }
+    footer { padding: 28px 0; background: #49365f; color: #fff0f7; }
 
     .footer-inner {
       display: flex;
@@ -487,94 +376,34 @@
       flex-wrap: wrap;
     }
 
-    footer p {
-      margin: 0;
-      font-size: .9rem;
-    }
-
-    .note {
-      font-size: .85rem;
-      color: var(--muted);
-      margin-top: 18px;
-    }
-
-    /* RESPONSIVE */
+    footer p { margin: 0; font-size: .9rem; }
+    .note { font-size: .85rem; color: var(--muted); margin-top: 18px; }
 
     @media (max-width: 820px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .profile-card {
-        max-width: 520px;
-      }
-
-      .nav-wrap {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 14px 0;
-        gap: 8px;
-      }
-
-      nav {
-        width: 100%;
-        overflow-x: auto;
-        flex-wrap: nowrap;
-        padding-bottom: 3px;
-      }
-
-      nav a {
-        white-space: nowrap;
-      }
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .profile-card { max-width: 520px; }
+      .nav-wrap { align-items: flex-start; flex-direction: column; padding: 14px 0; gap: 8px; }
+      nav { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 3px; }
+      nav a { white-space: nowrap; }
     }
 
     @media (max-width: 640px) {
-      .container {
-        width: min(100% - 28px, 1120px);
-      }
-
-      .hero {
-        padding: 62px 0 52px;
-      }
-
-      section {
-        padding: 58px 0;
-      }
-
-      .grid,
-      .resource-list {
-        grid-template-columns: 1fr;
-      }
-
-      .sdg-panel {
-        grid-template-columns: 1fr;
-      }
-
-      .sdg-number {
-        width: 62px;
-        height: 62px;
-      }
-
-      .card-body {
-        padding: 19px;
-      }
-
-      .footer-inner {
-        flex-direction: column;
-      }
+      .container { width: min(100% - 28px, 1120px); }
+      .hero { padding: 62px 0 52px; }
+      section { padding: 58px 0; }
+      .grid, .resource-list { grid-template-columns: 1fr; }
+      .sdg-panel { grid-template-columns: 1fr; }
+      .sdg-number { width: 62px; height: 62px; }
+      .card-body { padding: 19px; }
+      .footer-inner { flex-direction: column; }
     }
   </style>
 </head>
 
 <body>
-
-  <!-- NAVIGATION -->
-
   <header class="topbar">
     <div class="container nav-wrap">
       <a class="brand" href="#home">NURAIN<span>.</span></a>
-
       <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#sdg">SDG</a>
@@ -588,647 +417,293 @@
   </header>
 
   <main>
-
-    <!-- HOME -->
-
     <section class="hero" id="home">
       <div class="container hero-grid">
-
         <div>
-          <span class="eyebrow">
-            Mobile Application Programming · e-Portfolio
-          </span>
-
-          <h1>
-            Hello, I'm<br>
-            <span>Nurain Syafiyah.</span>
-          </h1>
-
+          <span class="eyebrow">Mobile Application Programming · e-Portfolio</span>
+          <h1>Hello, I'm<br><span>Nurain Syafiyah.</span></h1>
           <p>
             I am a Computer Science student at Universiti Kebangsaan Malaysia.
-            This e-Portfolio showcases my learning journey, laboratory
-            activities and mobile application projects throughout the
-            Mobile Application Programming course.
+            This e-Portfolio showcases my learning journey and the mobile
+            application development skills I gained throughout this course.
           </p>
-
-          <a class="button" href="#labs">
-            Explore My Work →
-          </a>
-
-          <a class="button secondary" href="#projects">
-            View Projects
-          </a>
+          <a class="button" href="#labs">Explore My Work →</a>
+          <a class="button secondary" href="#projects">View Projects</a>
         </div>
 
         <aside class="profile-card" aria-label="Student profile">
-
           <div class="avatar" aria-hidden="true">NS</div>
-
           <h2>Nurain Syafiyah</h2>
           <p class="sub">Universiti Kebangsaan Malaysia</p>
-
-          <div class="profile-line">
-            <small>Matric Number</small>
-            <strong>A210042</strong>
-          </div>
-
-          <div class="profile-line">
-            <small>Programme</small>
-            <strong>Ijazah Sarjana Muda Sains Komputer (Teknologi Rangkaian)</strong>
-          </div>
-
-          <div class="profile-line">
-            <small>Instructor</small>
-            <strong>Dr Norizal</strong>
-          </div>
-
-          <div class="profile-line">
-            <small>Course</small>
-            <strong>Mobile Application Programming</strong>
-          </div>
-
+          <div class="profile-line"><small>Matric Number</small><strong>A210042</strong></div>
+          <div class="profile-line"><small>Programme</small><strong>Ijazah Sarjana Muda Sains Komputer (Teknologi Rangkaian)</strong></div>
+          <div class="profile-line"><small>Instructor</small><strong>Dr Norizal</strong></div>
+          <div class="profile-line"><small>Course</small><strong>Mobile Application Programming</strong></div>
         </aside>
       </div>
     </section>
 
-    <!-- SDG -->
-
     <section id="sdg">
       <div class="container">
-
         <div class="section-heading">
           <span class="section-kicker">My chosen goal</span>
           <h2 class="section-title">Sustainable Development Goal</h2>
-          <p>
-            The global goal that connects with my learning and personal values.
-          </p>
+          <p>The global goal that connects with my learning and personal values.</p>
         </div>
-
         <div class="sdg-panel">
-
-          <div class="sdg-number" aria-label="Sustainable Development Goal 4">
-            4
-          </div>
-
+          <div class="sdg-number" aria-label="Sustainable Development Goal 4">4</div>
           <div>
             <h3>SDG 4 – Quality Education</h3>
             <p>
-              Quality education matters because it gives everyone the
-              opportunity to gain knowledge, develop useful skills and create
-              a better future. Through learning mobile application
-              development, I can build digital solutions that may make
-              information and services more accessible.
+              Quality education matters because it gives everyone the opportunity
+              to gain knowledge, develop useful skills and create a better future.
+              Through learning mobile application development, I can build digital
+              solutions that may make information and services more accessible.
             </p>
           </div>
-
         </div>
       </div>
     </section>
-
-    <!-- LABORATORY WORKS -->
 
     <section id="labs">
       <div class="container">
-
         <div class="section-heading">
           <span class="section-kicker">Coursework</span>
           <h2 class="section-title">My Laboratory Works</h2>
-          <p>
-            These laboratory activities document my progress in learning
-            Android application development, from designing the interface
-            to storing application data.
-          </p>
+          <p>These laboratory activities document my progress in learning mobile application development.</p>
         </div>
 
         <div class="grid">
-
-          <!-- LAB 1 -->
-
           <article class="card">
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/S4AKAv-frmo"
-              title="Lab 1 - User Interface"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/S4AKAv-frmo" title="Lab 1 - User Interface" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-              <div class="card-top">
-                <span class="tag">LAB 01</span>
-                <span class="tag">User Interface</span>
-              </div>
-
-              <h3>Lab 1 – UI Design</h3>
-
-              <p>
-                Introduction to designing a mobile application user
-                interface using Jetpack Compose. This includes arranging
-                interface elements and using composable functions to
-                structure the screen layout.
-              </p>
-
-              <div class="reflection">
-                <strong>Reflection</strong>
-                <p>
-                  This lab introduced me to the fundamentals of building
-                  a mobile user interface. I learned how to organise
-                  interface components and use layouts to create a
-                  clear and user-friendly application screen.
-                </p>
-              </div>
+              <div class="card-top"><span class="tag">LAB 01</span><span class="tag">User Interface</span></div>
+              <h3>Lab 1 – UI</h3>
+              <p>Introduction to designing a mobile application user interface and arranging interface components.</p>
+              <div class="reflection"><strong>Reflection</strong><p>This lab introduced me to the basic principles of building a mobile user interface. I learned that clear layouts and thoughtful component placement help make an application easier to understand and use.</p></div>
             </div>
           </article>
 
-          <!-- LAB 2 -->
-
           <article class="card">
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/WkGenphYvpk"
-              title="Lab 2 - Interaction"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/WkGenphYvpk" title="Lab 2 - Interaction" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-              <div class="card-top">
-                <span class="tag">LAB 02</span>
-                <span class="tag">Interaction</span>
-              </div>
-
-              <h3>Lab 2 – User Interaction</h3>
-
-              <p>
-                Learning how users interact with mobile interface elements
-                and how an application responds to user actions through
-                interactive components and state management.
-              </p>
-
-              <div class="reflection">
-                <strong>Reflection</strong>
-                <p>
-                  This lab helped me understand how to make an application
-                  interactive. I learned how user actions can update the
-                  interface and how application state helps display
-                  changing information.
-                </p>
-              </div>
+              <div class="card-top"><span class="tag">LAB 02</span><span class="tag">Interaction</span></div>
+              <h3>Lab 2 – Interaction</h3>
+              <p>Learning how users interact with interface elements and how an application responds to user actions.</p>
+              <div class="reflection"><strong>Reflection</strong><p>This lab helped me understand how to make an application interactive. I learned to connect user actions with suitable responses so that the application feels more useful and intuitive.</p></div>
             </div>
           </article>
 
-          <!-- LAB 3 -->
-
           <article class="card">
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/UOb_QLC2nn0"
-              title="Lab 3 - Material Design"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/UOb_QLC2nn0" title="Lab 3 - Material Design" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-              <div class="card-top">
-                <span class="tag">LAB 03</span>
-                <span class="tag">Material Design</span>
-              </div>
-
+              <div class="card-top"><span class="tag">LAB 03</span><span class="tag">Material Design</span></div>
               <h3>Lab 3 – Material Design</h3>
-
-              <p>
-                Applying Material Design concepts and components to
-                improve the appearance, consistency and usability of
-                an Android application interface.
-              </p>
-
-              <div class="reflection">
-                <strong>Reflection</strong>
-                <p>
-                  Through this lab, I became more familiar with Material
-                  Design components and visual consistency. I learned
-                  how colours, spacing, typography and interface
-                  components contribute to a better user experience.
-                </p>
-              </div>
+              <p>Applying Material Design concepts to create a consistent and user-friendly mobile interface.</p>
+              <div class="reflection"><strong>Reflection</strong><p>Through this lab, I became more familiar with Material Design components and visual consistency. I learned how consistent spacing, colours and components can improve the overall user experience.</p></div>
             </div>
           </article>
 
-          <!-- LAB 4 -->
-
           <article class="card">
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/Z3Oqe4Upm48"
-              title="Lab 4 - Navigation"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/Z3Oqe4Upm48" title="Lab 4 - Navigation" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-              <div class="card-top">
-                <span class="tag">LAB 04</span>
-                <span class="tag">Navigation</span>
-              </div>
-
+              <div class="card-top"><span class="tag">LAB 04</span><span class="tag">Navigation</span></div>
               <h3>Lab 4 – Navigation</h3>
-
-              <p>
-                Understanding how to navigate between different screens
-                in an Android application and organise the application
-                flow using navigation components.
-              </p>
-
-              <div class="reflection">
-                <strong>Reflection</strong>
-                <p>
-                  This lab helped me understand how navigation connects
-                  different screens in an application. I learned that
-                  a clear navigation flow makes it easier for users
-                  to access different features.
-                </p>
-              </div>
+              <p>Understanding navigation between screens and organising the flow of a mobile application.</p>
+              <div class="reflection"><strong>Reflection</strong><p>This lab helped me understand how navigation connects different screens in an application. I learned that a clear navigation flow allows users to move between features more easily.</p></div>
             </div>
           </article>
-
-          <!-- LAB 5 -->
 
           <article class="card">
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/VeioFju1O68"
-              title="Lab 5 - Room Database"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/VeioFju1O68" title="Lab 5 - Room Database" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-              <div class="card-top">
-                <span class="tag">LAB 05</span>
-                <span class="tag">Room Database</span>
-              </div>
-
-              <h3>Lab 5 – Local Data Storage</h3>
-
-              <p>
-                Exploring local data storage in Android using the Room
-                Persistence Library, including the use of entities,
-                data access objects (DAO) and a Room database.
-              </p>
-
-              <div class="reflection">
-                <strong>Reflection</strong>
-                <p>
-                  This lab introduced me to storing and managing
-                  application data locally using Room. I learned how
-                  structured data can be inserted, retrieved and
-                  maintained for future use.
-                </p>
-              </div>
+              <div class="card-top"><span class="tag">LAB 05</span><span class="tag">Room Database</span></div>
+              <h3>Lab 5 – Room</h3>
+              <p>Exploring local data storage and the use of the Room persistence library in an Android application.</p>
+              <div class="reflection"><strong>Reflection</strong><p>This lab introduced me to storing and managing application data locally using Room. I gained a better understanding of how structured data can be saved and retrieved for later use.</p></div>
             </div>
           </article>
-
         </div>
 
-        <p class="note">
-          The laboratory demonstration videos are embedded from YouTube.
-          Click the play button to watch each demonstration.
-        </p>
-
+        <p class="note">All five laboratory demonstration videos are embedded from YouTube. Click the play button to watch each demonstration.</p>
       </div>
     </section>
-
-    <!-- PROJECTS -->
 
     <section id="projects">
       <div class="container">
-
         <div class="section-heading">
           <span class="section-kicker">Application development</span>
           <h2 class="section-title">My Projects</h2>
-          <p>
-            These projects demonstrate how I applied mobile application
-            development concepts through practical Android application
-            implementation.
-          </p>
+          <p>My project work demonstrates how I applied the concepts and tools learned during the course.</p>
         </div>
 
         <div class="grid">
-
-          <!-- PROJECT 1 -->
-
+          <!-- PROJECT 1: StudyTracker -->
           <article class="card project-card">
-
-            <iframe
-              class="video-frame"
-              src="https://www.youtube.com/embed/cwWbjZ4A5qc"
-              title="Project 1 - Library Location App"
-              loading="lazy"
-              allowfullscreen>
-            </iframe>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/cwWbjZ4A5qc" title="Project 1 - StudyTracker" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-
-              <div class="card-top">
-                <span class="tag">PROJECT 01</span>
-                <span class="tag">Android Application</span>
-              </div>
-
-              <h3>Library Location App</h3>
-
+              <div class="card-top"><span class="tag">PROJECT 01</span><span class="tag">SDG 4 · Quality Education</span></div>
+              <h3>StudyTracker</h3>
               <p>
-                This project focuses on developing an Android application
-                that helps users discover library locations. The application
-                provides a mobile interface for accessing library-related
-                information and exploring nearby library locations.
+                StudyTracker is an academic task management application designed
+                to help university students organise assignments, Final Year Project
+                (FYP) work and laboratory reports. Users can record tasks by category,
+                set due dates and monitor their completion progress.
               </p>
-
+              <div class="reflection">
+                <strong>Problem Statement</strong>
+                <p>
+                  University students often struggle to manage multiple academic
+                  responsibilities with different deadlines. Without an organised
+                  system, students may forget tasks, miss deadlines and experience
+                  unnecessary stress. StudyTracker provides a simple platform to
+                  record academic tasks, organise them by category, set due dates
+                  and track completion progress, supporting better study organisation
+                  under SDG 4 – Quality Education.
+                </p>
+              </div>
               <div class="reflection">
                 <strong>Lessons Learned</strong>
                 <p>
-                  Through this project, I gained practical experience
-                  in applying Android development concepts. I learned
-                  the importance of designing a clear interface,
-                  implementing application features and testing
-                  the application to identify problems.
+                  Through this project, I practised developing a task management
+                  application and learned how local data storage using SharedPreferences
+                  can retain information between app sessions.
                 </p>
               </div>
-
-              <div class="project-links">
-                <a class="button secondary"
-                   href="#"
-                   aria-label="Project 1 GitHub repository">
-                  GitHub Repository
-                </a>
-              </div>
-
+              <a class="button secondary" href="https://github.com/ainsya08/project-1-mobile-app.git" target="_blank" rel="noopener noreferrer">View Project 1 on GitHub ↗</a>
             </div>
           </article>
 
-          <!-- PROJECT 2 -->
-
+          <!-- PROJECT 2: Enhanced StudyTracker -->
           <article class="card project-card">
-
-            <div class="video-placeholder">
-              <div>
-                <strong>Project 2 Demonstration</strong>
-                Video demonstration will be added soon.
-              </div>
-            </div>
-
+            <iframe class="video-frame" src="https://www.youtube.com/embed/dXfe53pAzyY" title="Project 2 - StudyTracker Enhanced Version" loading="lazy" allowfullscreen></iframe>
             <div class="card-body">
-
-              <div class="card-top">
-                <span class="tag">PROJECT 02</span>
-                <span class="tag">Enhanced Android Application</span>
-              </div>
-
-              <h3>Library Location App</h3>
-
+              <div class="card-top"><span class="tag">PROJECT 02</span><span class="tag">Enhanced Mobile App</span></div>
+              <h3>StudyTracker – Enhanced Version</h3>
               <p>
-                This project involves further development of the Library
-                Location App. The application includes different sections
-                such as Home, Search, Summary, Community and About to
-                organise its features and information.
+                Project 2 enhances StudyTracker with seven screens: Home, Detail,
+                Add Task, Search, Summary, Community and About. It combines local
+                task management with cloud-based task sharing and nearby library
+                discovery.
               </p>
-
-              <p>
-                The development also involves local data management
-                using Room, community-related functionality using
-                Firebase, and API integration for retrieving additional
-                information. Location services are used to support
-                the discovery of nearby libraries.
-              </p>
-
               <div class="reflection">
-                <strong>Lessons Learned</strong>
+                <strong>Key Features</strong>
                 <p>
-                  Through this project, I gained experience in combining
-                  different Android application components. I learned
-                  how local databases, external services and location
-                  features can work together. I also improved my
-                  troubleshooting, integration and application testing
-                  skills.
+                  Users can manage academic tasks and categories, search tasks,
+                  monitor completion progress, and share tasks through the Community
+                  feature using Firebase Firestore. The app also obtains the current
+                  GPS location and uses the Overpass API with OpenStreetMap data
+                  to find nearby libraries within 5 kilometres.
                 </p>
               </div>
-
-              <div class="project-links">
-                <a class="button secondary"
-                   href="#"
-                   aria-label="Project 2 GitHub repository">
-                  GitHub Repository
-                </a>
+              <div class="reflection">
+                <strong>Technologies & Lessons Learned</strong>
+                <p>
+                  This project gave me practical experience with Kotlin, Jetpack
+                  Compose, MVVM, Room Database, Firebase Firestore, Retrofit,
+                  Overpass API and FusedLocationProviderClient. I learned how
+                  local persistence, cloud services, web API integration and
+                  location services work together in an Android application.
+                </p>
               </div>
-
+              <a class="button secondary" href="https://github.com/ainsya08/project-2-mobile-app.git" target="_blank" rel="noopener noreferrer">View Project 2 on GitHub ↗</a>
             </div>
           </article>
-
         </div>
 
-        <p class="note">
-          Project 1 demonstration video is available above.
-          Add the Project 1 and Project 2 GitHub repository URLs,
-          and the Project 2 demonstration video when they are ready.
-        </p>
-
+        <p class="note">Project demonstration videos and source-code repositories are linked above.</p>
       </div>
     </section>
-
-    <!-- REFLECTION -->
 
     <section id="reflection">
       <div class="container">
-
         <div class="section-heading">
           <span class="section-kicker">Looking back</span>
           <h2 class="section-title">Reflection & Learning Journey</h2>
-          <p>
-            My progress throughout the Mobile Application Programming course.
-          </p>
+          <p>My progress throughout the Mobile Application Programming course.</p>
         </div>
-
         <div class="reflection-panel">
-
           <p>
-            Throughout this course, I developed my understanding of
-            Android application development step by step. I started
-            by learning how to design user interfaces and implement
-            user interactions. I then explored Material Design,
-            navigation between screens and local data storage
-            using the Room Persistence Library.
+            Throughout this course, I developed my understanding of mobile
+            application development step by step, starting with user interface
+            design and interaction. The laboratory activities helped me explore
+            Material Design, application navigation and local data storage using Room.
           </p>
-
           <p>
-            The laboratory activities helped me understand the
-            fundamental components of Android development. By
-            completing these activities, I gained practical experience
-            in using Kotlin and Jetpack Compose to build and organise
-            application interfaces and features.
+            Through Project 1, I learned to develop a simple academic task
+            management application. Project 2 allowed me to extend the application
+            by integrating Room Database, Firebase Firestore, Retrofit web API
+            communication and GPS location services.
           </p>
-
           <p>
-            Through the projects, I had the opportunity to apply
-            the concepts I learned to develop a Library Location App.
-            I also gained experience in working with databases,
-            APIs, Firebase and location-related functionality.
+            Overall, this learning journey improved my technical knowledge,
+            problem-solving skills and confidence in developing Android applications.
           </p>
-
-          <p>
-            Overall, this learning journey improved my technical
-            knowledge, problem-solving abilities and confidence
-            in developing Android applications. It also helped
-            me understand the importance of testing, debugging
-            and improving an application throughout its development.
-          </p>
-
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-
     <section id="skills">
       <div class="container">
-
         <div class="section-heading">
-          <span class="section-kicker">What I learned</span>
+          <span class="section-kicker">What I use</span>
           <h2 class="section-title">Skills & Tech Stack</h2>
-          <p>
-            Programming languages, development tools and technologies
-            explored throughout the laboratory activities and projects.
-          </p>
+          <p>Technologies and tools included in my mobile application development learning journey.</p>
         </div>
-
         <div class="skills" aria-label="Technical skills">
           <span class="skill">Kotlin</span>
           <span class="skill">Android Studio</span>
           <span class="skill">Jetpack Compose</span>
-          <span class="skill">UI Design</span>
-          <span class="skill">State Management</span>
-          <span class="skill">Material Design</span>
-          <span class="skill">Navigation</span>
+          <span class="skill">SharedPreferences</span>
           <span class="skill">Room Database</span>
-          <span class="skill">DAO</span>
-          <span class="skill">Firebase</span>
-          <span class="skill">REST API</span>
+          <span class="skill">Firebase Firestore</span>
           <span class="skill">Retrofit</span>
-          <span class="skill">Location Services</span>
-          <span class="skill">Application Testing</span>
-          <span class="skill">Debugging</span>
+          <span class="skill">Overpass API</span>
+          <span class="skill">OpenStreetMap</span>
+          <span class="skill">GPS Location Services</span>
+          <span class="skill">MVVM</span>
         </div>
-
       </div>
     </section>
-
-    <!-- RESOURCES -->
 
     <section id="resources">
       <div class="container">
-
         <div class="section-heading">
           <span class="section-kicker">References</span>
           <h2 class="section-title">Resources & Acknowledgements</h2>
-          <p>
-            Documentation and learning resources that support
-            my mobile application development journey.
-          </p>
+          <p>Learning resources and tools that support the development of this e-Portfolio and the coursework.</p>
         </div>
-
         <div class="resource-list">
-
           <div class="resource">
             <h3>Android Developers</h3>
-            <p>
-              Official Android documentation and learning materials:
-              <a href="https://developer.android.com/"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                developer.android.com
-              </a>.
-            </p>
+            <p>Official Android documentation and learning materials: <a href="https://developer.android.com/" target="_blank" rel="noopener noreferrer">developer.android.com</a>.</p>
           </div>
-
           <div class="resource">
             <h3>Kotlin Documentation</h3>
-            <p>
-              Official Kotlin language documentation:
-              <a href="https://kotlinlang.org/docs/home.html"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                kotlinlang.org
-              </a>.
-            </p>
+            <p>Official Kotlin language documentation: <a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener noreferrer">kotlinlang.org</a>.</p>
           </div>
-
           <div class="resource">
             <h3>Jetpack Compose</h3>
-            <p>
-              Guides and references for building native Android user
-              interfaces:
-              <a href="https://developer.android.com/compose"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                Android Jetpack Compose
-              </a>.
-            </p>
+            <p>Guides and references for building native Android UI: <a href="https://developer.android.com/compose" target="_blank" rel="noopener noreferrer">Android Jetpack Compose</a>.</p>
           </div>
-
           <div class="resource">
-            <h3>Room Persistence Library</h3>
-            <p>
-              Official documentation about local database storage
-              in Android:
-              <a href="https://developer.android.com/training/data-storage/room"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                Android Room
-              </a>.
-            </p>
+            <h3>OpenStreetMap & Overpass API</h3>
+            <p>Open map data and API query service used for nearby library discovery: <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> and <a href="https://overpass-api.de/" target="_blank" rel="noopener noreferrer">Overpass API</a>.</p>
           </div>
-
-          <div class="resource">
-            <h3>Firebase Documentation</h3>
-            <p>
-              Documentation for integrating Firebase services:
-              <a href="https://firebase.google.com/docs"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                firebase.google.com
-              </a>.
-            </p>
-          </div>
-
           <div class="resource">
             <h3>AI Assistance</h3>
-            <p>
-              ChatGPT was used to assist with the initial HTML structure,
-              layout and wording of this e-Portfolio. The student is
-              responsible for reviewing the content and ensuring that
-              all project information accurately reflects the work completed.
-            </p>
+            <p>ChatGPT was used to assist with drafting and reviewing the e-Portfolio structure and wording. The project implementation and content should be reviewed by the student.</p>
           </div>
-
         </div>
       </div>
     </section>
-
   </main>
-
-  <!-- FOOTER -->
 
   <footer>
     <div class="container footer-inner">
-
-      <p>
-        <strong>Nurain Syafiyah</strong> · A210042
-      </p>
-
-      <p>
-        Mobile Application Programming e-Portfolio · 2026
-      </p>
-
+      <p><strong>Nurain Syafiyah</strong> · A210042</p>
+      <p>Mobile Application Programming e-Portfolio · 2026</p>
     </div>
   </footer>
-
 </body>
 </html>
