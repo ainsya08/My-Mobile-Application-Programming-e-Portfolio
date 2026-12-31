@@ -291,20 +291,26 @@
       background: #f5eaf4;
     }
 
-    .video-placeholder {
-      aspect-ratio: 16 / 9;
+    .gallery {
       display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 20px;
-      color: #5b6d86;
-      background: linear-gradient(135deg,#eaf4ff,#ffeaf2 55%,#f0e7ff);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      padding: 14px;
+      background: #faf7ff;
+      border-bottom: 1px solid var(--line);
     }
 
-    .video-placeholder strong {
+    .gallery.single {
+      grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
       display: block;
-      color: var(--primary-dark);
-      margin-bottom: 5px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: white;
     }
 
     .reflection {
@@ -391,7 +397,7 @@
       .container { width: min(100% - 28px, 1120px); }
       .hero { padding: 62px 0 52px; }
       section { padding: 58px 0; }
-      .grid, .resource-list { grid-template-columns: 1fr; }
+      .grid, .resource-list, .gallery { grid-template-columns: 1fr; }
       .sdg-panel { grid-template-columns: 1fr; }
       .sdg-number { width: 62px; height: 62px; }
       .card-body { padding: 19px; }
@@ -474,8 +480,12 @@
         </div>
 
         <div class="grid">
+          <!-- LAB 1 -->
           <article class="card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/S4AKAv-frmo" title="Lab 1 - User Interface" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery single">
+              <img src="lab1.jpg" alt="Lab 1 UI screenshot">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">LAB 01</span><span class="tag">User Interface</span></div>
               <h3>Lab 1 – UI</h3>
@@ -484,8 +494,12 @@
             </div>
           </article>
 
+          <!-- LAB 2 -->
           <article class="card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/WkGenphYvpk" title="Lab 2 - Interaction" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery single">
+              <img src="lab2.jpg" alt="Lab 2 Interaction screenshot">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">LAB 02</span><span class="tag">Interaction</span></div>
               <h3>Lab 2 – Interaction</h3>
@@ -494,8 +508,13 @@
             </div>
           </article>
 
+          <!-- LAB 3 -->
           <article class="card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/UOb_QLC2nn0" title="Lab 3 - Material Design" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery">
+              <img src="lab3.jpg" alt="Lab 3 Material Design screenshot 1">
+              <img src="lab3_2.jpg" alt="Lab 3 Material Design screenshot 2">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">LAB 03</span><span class="tag">Material Design</span></div>
               <h3>Lab 3 – Material Design</h3>
@@ -504,8 +523,14 @@
             </div>
           </article>
 
+          <!-- LAB 4 -->
           <article class="card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/Z3Oqe4Upm48" title="Lab 4 - Navigation" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery">
+              <img src="lab4.jpg" alt="Lab 4 Navigation screenshot 1">
+              <img src="lab4_2.jpg" alt="Lab 4 Navigation screenshot 2">
+              <img src="lab4_3.jpg" alt="Lab 4 Navigation screenshot 3">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">LAB 04</span><span class="tag">Navigation</span></div>
               <h3>Lab 4 – Navigation</h3>
@@ -514,8 +539,12 @@
             </div>
           </article>
 
+          <!-- LAB 5 -->
           <article class="card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/VeioFju1O68" title="Lab 5 - Room Database" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery single">
+              <img src="lab5.jpg" alt="Lab 5 Room Database screenshot">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">LAB 05</span><span class="tag">Room Database</span></div>
               <h3>Lab 5 – Room</h3>
@@ -525,7 +554,7 @@
           </article>
         </div>
 
-        <p class="note">All five laboratory demonstration videos are embedded from YouTube. Click the play button to watch each demonstration.</p>
+        <p class="note">All five laboratory demonstration videos are embedded from YouTube, and screenshots of each lab are shown above.</p>
       </div>
     </section>
 
@@ -541,6 +570,13 @@
           <!-- PROJECT 1: StudyTracker -->
           <article class="card project-card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/cwWbjZ4A5qc" title="Project 1 - StudyTracker" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery">
+              <img src="p1.jpg" alt="Project 1 StudyTracker screenshot 1">
+              <img src="p1_2.jpg" alt="Project 1 StudyTracker screenshot 2">
+              <img src="p1_3.jpg" alt="Project 1 StudyTracker screenshot 3">
+              <img src="p1_4.jpg" alt="Project 1 StudyTracker screenshot 4">
+              <img src="p1_5.jpg" alt="Project 1 StudyTracker screenshot 5">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">PROJECT 01</span><span class="tag">SDG 4 · Quality Education</span></div>
               <h3>StudyTracker</h3>
@@ -577,6 +613,9 @@
           <!-- PROJECT 2: Enhanced StudyTracker -->
           <article class="card project-card">
             <iframe class="video-frame" src="https://www.youtube.com/embed/dXfe53pAzyY" title="Project 2 - StudyTracker Enhanced Version" loading="lazy" allowfullscreen></iframe>
+            <div class="gallery single">
+              <img src="p2.jpg" alt="Project 2 StudyTracker Enhanced screenshot">
+            </div>
             <div class="card-body">
               <div class="card-top"><span class="tag">PROJECT 02</span><span class="tag">Enhanced Mobile App</span></div>
               <h3>StudyTracker – Enhanced Version</h3>
@@ -611,7 +650,7 @@
           </article>
         </div>
 
-        <p class="note">Project demonstration videos and source-code repositories are linked above.</p>
+        <p class="note">Project demonstration videos, screenshots and source-code repositories are linked above.</p>
       </div>
     </section>
 
